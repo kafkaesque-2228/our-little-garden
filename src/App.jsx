@@ -65,7 +65,7 @@ export default function App() {
     <>
       <audio
         ref={audioRef}
-        src="/audio/our-song.m4a"
+        src={`${import.meta.env.BASE_URL}audio/our-song.m4a`}
         loop
         preload="auto"
       />
@@ -210,4 +210,3 @@ export default function App() {
     </>
   )
 }
-
